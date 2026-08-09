@@ -1,0 +1,436 @@
+state,state_po,district,calc_lean,n_years_available,cook_lean,incumbent,cook_rating,ie_rating,sabato_rating,wh_rating,econ_rating,votehub_rating,st_rating,lean,lean_source,pvi_label,incumbent_name,incumbent_party,seat_is_vacant
+ALABAMA,AL,1,-0.26595084170271005,2,,,,,,,,,,-0.26595084170271005,calculated_2022_2024,R+27,Barry Moore,Republican,False
+ALABAMA,AL,2,-0.07717575773450844,2,-0.07,Shomari Figures,Solid R (flip),Likely R (flip),Likely R (flip),Tilt R (flip),Tossup,Tilt R (flip),Tossup,-0.07,cook_pvi,R+7,Shomari Figures,Democrat,False
+ALABAMA,AL,3,-0.24313270810055282,2,,,,,,,,,,-0.24313270810055282,calculated_2022_2024,R+24,Mike Rogers,Republican,False
+ALABAMA,AL,4,-0.303814295948159,2,,,,,,,,,,-0.303814295948159,calculated_2022_2024,R+30,Robert B. Aderholt,Republican,False
+ALABAMA,AL,5,-0.22067255317255172,2,,,,,,,,,,-0.22067255317255172,calculated_2022_2024,R+22,Dale W. Strong,Republican,False
+ALABAMA,AL,6,-0.2255440701447935,2,,,,,,,,,,-0.2255440701447935,calculated_2022_2024,R+23,Gary J. Palmer,Republican,False
+ALABAMA,AL,7,0.14322885701892057,2,,,,,,,,,,0.14322885701892057,calculated_2022_2024,D+14,Terri A. Sewell,Democrat,False
+ALASKA,AK,0,-0.001983435411708978,2,-0.06,Nick Begich III,Likely R,Likely R,Likely R,Likely R,Lean R,Lean R,Likely R,-0.06,cook_pvi,R+6,Nicholas J. Begich III,Republican,False
+ARIZONA,AZ,1,-0.010311118449585321,2,-0.01,David Schweikert (retiring),Tossup,Tossup,Tossup,Tossup,Likely D (flip),Lean D (flip),Likely D (flip),-0.01,cook_pvi,R+1,David Schweikert,Republican,False
+ARIZONA,AZ,2,-0.04032010338091971,2,-0.07,Eli Crane,Likely R,Likely R,Likely R,Likely R,Lean R,Lean R,Tossup,-0.07,cook_pvi,R+7,Elijah Crane,Republican,False
+ARIZONA,AZ,3,0.2500556639114099,2,,,,,,,,,,0.2500556639114099,calculated_2022_2024,D+25,Yassamin Ansari,Democrat,False
+ARIZONA,AZ,4,0.05051737144242313,2,,,,,,,,,,0.05051737144242313,calculated_2022_2024,D+5,Greg Stanton,Democrat,False
+ARIZONA,AZ,5,-0.10186262065135399,2,-0.1,Andy Biggs (retiring),Solid R,Solid R,Safe R,Safe R,Likely R,Solid R,Safe R,-0.1,cook_pvi,R+10,Andy Biggs,Republican,False
+ARIZONA,AZ,6,-0.008696861347073065,2,0.0,Juan Ciscomani,Tossup,Tossup,Tossup,Tilt D (flip),Lean D (flip),Lean D (flip),Likely D (flip),0.0,cook_pvi,EVEN,Juan Ciscomani,Republican,False
+ARIZONA,AZ,7,0.14140112188102788,2,,,,,,,,,,0.14140112188102788,calculated_2022_2024,D+14,Adelita S. Grijalva,Democrat,False
+ARIZONA,AZ,8,-0.26358701279290847,2,-0.08,Abraham Hamadeh,Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Likely R,-0.08,cook_pvi,R+8,Abraham J. Hamadeh,Republican,False
+ARIZONA,AZ,9,-0.3139260067432351,2,,,,,,,,,,-0.3139260067432351,calculated_2022_2024,R+31,Paul A. Gosar,Republican,False
+ARKANSAS,AR,1,-0.24370110597732192,2,,,,,,,,,,-0.24370110597732192,calculated_2022_2024,R+24,"Eric A. ""Rick"" Crawford",Republican,False
+ARKANSAS,AR,2,-0.10826577564769144,2,-0.08,French Hill,Solid R,Solid R,Safe R,Safe R,Safe R,Likely R,Likely R,-0.08,cook_pvi,R+8,J. French Hill,Republican,False
+ARKANSAS,AR,3,-0.16208186084841764,2,,,,,,,,,,-0.16208186084841764,calculated_2022_2024,R+16,Steve Womack,Republican,False
+ARKANSAS,AR,4,-0.22839939870821502,2,,,,,,,,,,-0.22839939870821502,calculated_2022_2024,R+23,Bruce Westerman,Republican,False
+CALIFORNIA,CA,1,-0.135644123853117,2,0.07,James Gallagher,Solid D (flip),Solid D (flip),Safe D (flip),Likely D (flip),Safe D (flip),Solid D (flip),Solid D,0.07,cook_pvi,D+7,James Gallagher,Republican,False
+CALIFORNIA,CA,2,0.23286981028821596,2,,,,,,,,,,0.23286981028821596,calculated_2022_2024,D+23,Jared Huffman,Democrat,False
+CALIFORNIA,CA,3,-0.0441448548901574,2,,,,,,,,,,-0.0441448548901574,calculated_2022_2024,R+4,Kevin Kiley,Independent,False
+CALIFORNIA,CA,4,0.1727211881141752,2,,,,,,,,,,0.1727211881141752,calculated_2022_2024,D+17,Mike Thompson,Democrat,False
+CALIFORNIA,CA,5,-0.11393935686303946,2,,,,,,,,,,-0.11393935686303946,calculated_2022_2024,R+11,Tom McClintock,Republican,False
+CALIFORNIA,CA,6,0.06925939604898701,2,0.05,Kevin Kiley,Solid D (flip),Lean D (flip),Likely D (flip),Lean D (flip),Likely D (flip),Likely D (flip),Solid D,0.05,cook_pvi,D+5,Ami Bera,Democrat,False
+CALIFORNIA,CA,7,0.17649153198530027,2,,,,,,,,,,0.17649153198530027,calculated_2022_2024,D+18,Doris O. Matsui,Democrat,False
+CALIFORNIA,CA,8,0.2499293265082217,2,,,,,,,,,,0.2499293265082217,calculated_2022_2024,D+25,John Garamendi,Democrat,False
+CALIFORNIA,CA,9,0.03447077375300317,2,,,,,,,,,,0.03447077375300317,calculated_2022_2024,D+3,Josh Harder,Democrat,False
+CALIFORNIA,CA,10,0.20880086199530096,2,,,,,,,,,,0.20880086199530096,calculated_2022_2024,D+21,Mark DeSaulnier,Democrat,False
+CALIFORNIA,CA,11,0.32636411894377026,2,,,,,,,,,,0.32636411894377026,calculated_2022_2024,D+33,Nancy Pelosi,Democrat,False
+CALIFORNIA,CA,12,0.32880450698707553,2,,,,,,,,,,0.32880450698707553,calculated_2022_2024,D+33,Lateefah Simon,Democrat,False
+CALIFORNIA,CA,13,0.000599485789792964,2,0.02,Adam Gray,Lean D,Tilt D,Lean D,Lean D,Likely D,Solid D,Solid D,0.02,cook_pvi,D+2,Adam Gray,Democrat,False
+CALIFORNIA,CA,14,0.18689450059042811,2,,,,,,,,,,0.18689450059042811,calculated_2022_2024,D+19,,,True
+CALIFORNIA,CA,15,0.24191861428515443,2,,,,,,,,,,0.24191861428515443,calculated_2022_2024,D+24,Kevin Mullin,Democrat,False
+CALIFORNIA,CA,16,0.2514335757417897,2,,,,,,,,,,0.2514335757417897,calculated_2022_2024,D+25,Sam T. Liccardo,Democrat,False
+CALIFORNIA,CA,17,0.1944062953305803,2,,,,,,,,,,0.1944062953305803,calculated_2022_2024,D+19,Ro Khanna,Democrat,False
+CALIFORNIA,CA,18,0.15382842209392927,2,,,,,,,,,,0.15382842209392927,calculated_2022_2024,D+15,Zoe Lofgren,Democrat,False
+CALIFORNIA,CA,19,0.1911649201792538,2,,,,,,,,,,0.1911649201792538,calculated_2022_2024,D+19,Jimmy Panetta,Democrat,False
+CALIFORNIA,CA,20,-0.2097984540159262,2,,,,,,,,,,-0.2097984540159262,calculated_2022_2024,R+21,Vince Fong,Republican,False
+CALIFORNIA,CA,21,0.035196232568761754,2,0.05,Jim Costa,Likely D,Likely D,Likely D,Likely D,Safe D,Solid D,Solid D,0.05,cook_pvi,D+5,Jim Costa,Democrat,False
+CALIFORNIA,CA,22,-0.023284264145246925,2,0.01,David Valadao,Tossup,Tilt R,Tossup,Tilt D (flip),Lean D (flip),Lean D (flip),Lean D (flip),0.01,cook_pvi,D+1,David G. Valadao,Republican,False
+CALIFORNIA,CA,23,-0.10440438752085682,2,-0.09,Jay Obernolte,Solid R,Solid R,Safe R,Safe R,Safe R,Likely R,Safe R,-0.09,cook_pvi,R+9,Jay Obernolte,Republican,False
+CALIFORNIA,CA,24,0.11775183363535208,2,,,,,,,,,,0.11775183363535208,calculated_2022_2024,D+12,Salud O. Carbajal,Democrat,False
+CALIFORNIA,CA,25,0.06959026304748234,2,,,,,,,,,,0.06959026304748234,calculated_2022_2024,D+7,Raul Ruiz,Democrat,False
+CALIFORNIA,CA,26,0.05435718455378413,2,,,,,,,,,,0.05435718455378413,calculated_2022_2024,D+5,Julia Brownley,Democrat,False
+CALIFORNIA,CA,27,-0.008107242255980335,2,,,,,,,,,,-0.008107242255980335,calculated_2022_2024,R+1,George Whitesides,Democrat,False
+CALIFORNIA,CA,28,0.15725635442387215,2,,,,,,,,,,0.15725635442387215,calculated_2022_2024,D+16,Judy Chu,Democrat,False
+CALIFORNIA,CA,29,0.22531714450651408,2,,,,,,,,,,0.22531714450651408,calculated_2022_2024,D+23,Luz M. Rivas,Democrat,False
+CALIFORNIA,CA,30,0.21831364337981718,2,,,,,,,,,,0.21831364337981718,calculated_2022_2024,D+22,Laura Friedman,Democrat,False
+CALIFORNIA,CA,31,0.09778317073430931,2,,,,,,,,,,0.09778317073430931,calculated_2022_2024,D+10,"Gilbert Ray Cisneros, Jr.",Democrat,False
+CALIFORNIA,CA,32,0.17829041497790626,2,,,,,,,,,,0.17829041497790626,calculated_2022_2024,D+18,Brad Sherman,Democrat,False
+CALIFORNIA,CA,33,0.08406117695227516,2,,,,,,,,,,0.08406117695227516,calculated_2022_2024,D+8,Pete Aguilar,Democrat,False
+CALIFORNIA,CA,34,0.2514335757417897,2,,,,,,,,,,0.2514335757417897,calculated_2022_2024,D+25,Jimmy Gomez,Democrat,False
+CALIFORNIA,CA,35,0.08029399330715553,2,,,,,,,,,,0.08029399330715553,calculated_2022_2024,D+8,Norma J. Torres,Democrat,False
+CALIFORNIA,CA,36,0.19377661165503685,2,,,,,,,,,,0.19377661165503685,calculated_2022_2024,D+19,Ted Lieu,Democrat,False
+CALIFORNIA,CA,37,0.2514335757417897,2,,,,,,,,,,0.2514335757417897,calculated_2022_2024,D+25,Sydney Kamlager-Dove,Democrat,False
+CALIFORNIA,CA,38,0.09108180404602512,2,,,,,,,,,,0.09108180404602512,calculated_2022_2024,D+9,Linda T. Sánchez,Democrat,False
+CALIFORNIA,CA,39,0.07324172764575726,2,,,,,,,,,,0.07324172764575726,calculated_2022_2024,D+7,Mark Takano,Democrat,False
+CALIFORNIA,CA,40,-0.05904460006895568,2,,,,,,,,,,-0.05904460006895568,calculated_2022_2024,R+6,Young Kim,Republican,False
+CALIFORNIA,CA,41,-0.018747964109132736,2,,,,,,,,,,-0.018747964109132736,calculated_2022_2024,R+2,Ken Calvert,Republican,False
+CALIFORNIA,CA,42,0.18398504603735355,2,,,,,,,,,,0.18398504603735355,calculated_2022_2024,D+18,Robert Garcia,Democrat,False
+CALIFORNIA,CA,43,0.26345113598088377,2,,,,,,,,,,0.26345113598088377,calculated_2022_2024,D+26,Maxine Waters,Democrat,False
+CALIFORNIA,CA,44,0.21932702401416015,2,,,,,,,,,,0.21932702401416015,calculated_2022_2024,D+22,Nanette Diaz Barragán,Democrat,False
+CALIFORNIA,CA,45,-0.01011578013510811,2,0.03,Derek Tran,Lean D,Tilt D,Lean D,Likely D,Likely D,Solid D,Solid D,0.03,cook_pvi,D+3,Derek Tran,Democrat,False
+CALIFORNIA,CA,46,0.12751686103074245,2,,,,,,,,,,0.12751686103074245,calculated_2022_2024,D+13,J. Luis Correa,Democrat,False
+CALIFORNIA,CA,47,0.017205013933318636,2,,,,,,,,,,0.017205013933318636,calculated_2022_2024,D+2,Dave Min,Democrat,False
+CALIFORNIA,CA,48,-0.09683472289790857,2,0.02,Darrell Issa (retiring),Lean D (flip),Tilt D (flip),Lean D (flip),Tilt D (flip),Likely D (flip),Likely D (flip),Solid D (flip),0.02,cook_pvi,D+2,Darrell Issa,Republican,False
+CALIFORNIA,CA,49,0.025452735061496368,2,,,,,,,,,,0.025452735061496368,calculated_2022_2024,D+3,Mike Levin,Democrat,False
+CALIFORNIA,CA,50,0.13701832183215956,2,,,,,,,,,,0.13701832183215956,calculated_2022_2024,D+14,Scott H. Peters,Democrat,False
+CALIFORNIA,CA,51,0.11423705469262513,2,,,,,,,,,,0.11423705469262513,calculated_2022_2024,D+11,Sara Jacobs,Democrat,False
+CALIFORNIA,CA,52,0.1663417421104566,2,,,,,,,,,,0.1663417421104566,calculated_2022_2024,D+17,Juan Vargas,Democrat,False
+COLORADO,CO,1,0.3019224310161035,2,,,,,,,,,,0.3019224310161035,calculated_2022_2024,D+30,Diana DeGette,Democrat,False
+COLORADO,CO,2,0.2098172455952949,2,,,,,,,,,,0.2098172455952949,calculated_2022_2024,D+21,Joe Neguse,Democrat,False
+COLORADO,CO,3,-0.011873626561207024,2,-0.05,Jeff Hurd,Solid R,Likely R,Likely R,Likely R,Tossup,Lean R,Lean R,-0.05,cook_pvi,R+5,Jeff Hurd,Republican,False
+COLORADO,CO,4,-0.09138234040196269,2,-0.09,Lauren Boebert,Solid R,Solid R,Safe R,Lean R,Likely R,Tilt R,Lean R,-0.09,cook_pvi,R+9,Lauren Boebert,Republican,False
+COLORADO,CO,5,-0.07536978335930689,2,-0.05,Jeff Crank,Likely R,Likely R,Likely R,Tilt R,Likely R,Lean R,Lean R,-0.05,cook_pvi,R+5,Jeff Crank,Republican,False
+COLORADO,CO,6,0.11317015497059951,2,,,,,,,,,,0.11317015497059951,calculated_2022_2024,D+11,Jason Crow,Democrat,False
+COLORADO,CO,7,0.07649451007589908,2,,,,,,,,,,0.07649451007589908,calculated_2022_2024,D+8,Brittany Pettersen,Democrat,False
+COLORADO,CO,8,0.0013414199249393854,2,0.0,Gabe Evans,Tossup,Tossup,Tossup,Tilt D (flip),Tossup,Lean D (flip),Lean D (flip),0.0,cook_pvi,EVEN,Gabe Evans,Republican,False
+CONNECTICUT,CT,1,0.123979501611088,2,,,,,,,,,,0.123979501611088,calculated_2022_2024,D+12,John B. Larson,Democrat,False
+CONNECTICUT,CT,2,0.0873663079988411,2,,,,,,,,,,0.0873663079988411,calculated_2022_2024,D+9,Joe Courtney,Democrat,False
+CONNECTICUT,CT,3,0.09196899992812935,2,,,,,,,,,,0.09196899992812935,calculated_2022_2024,D+9,Rosa L. DeLauro,Democrat,False
+CONNECTICUT,CT,4,0.11192447887741452,2,,,,,,,,,,0.11192447887741452,calculated_2022_2024,D+11,James A. Himes,Democrat,False
+CONNECTICUT,CT,5,0.012626559409218419,2,0.03,Jahana Hayes,Solid D,Solid D,Likely D,Safe D,Safe D,Solid D,Safe D,0.03,cook_pvi,D+3,Jahana Hayes,Democrat,False
+DELAWARE,DE,0,0.07250084040543525,2,,,,,,,,,,0.07250084040543525,calculated_2022_2024,D+7,Sarah McBride,Democrat,False
+FLORIDA,FL,1,-0.16804918291537252,2,,,,,,,,,,-0.16804918291537252,calculated_2022_2024,R+17,Jimmy Patronis,Republican,False
+FLORIDA,FL,2,-0.1057649157366824,2,-0.08,Neal Dunn (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.08,cook_pvi,R+8,Neal P. Dunn,Republican,False
+FLORIDA,FL,3,-0.1229749413642835,2,,,,,,,,,,-0.1229749413642835,calculated_2022_2024,R+12,Kat Cammack,Republican,False
+FLORIDA,FL,4,-0.08717113694381903,2,-0.05,Aaron Bean,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.05,cook_pvi,R+5,Aaron Bean,Republican,False
+FLORIDA,FL,5,-0.18894984237108145,2,,,,,,,,,,-0.18894984237108145,calculated_2022_2024,R+19,John H. Rutherford,Republican,False
+FLORIDA,FL,6,-0.2062423922929454,2,,,,,,,,,,-0.2062423922929454,calculated_2022_2024,R+21,Randy Fine,Republican,False
+FLORIDA,FL,7,-0.07386262008855149,2,-0.05,Cory Mills,Likely R,Likely R,Likely R,Lean R,Likely R,Lean R,Likely R,-0.05,cook_pvi,R+5,Cory Mills,Republican,False
+FLORIDA,FL,8,-0.13430998732260613,2,-0.08,Mike Haridopolos,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.08,cook_pvi,R+8,Mike Haridopolos,Republican,False
+FLORIDA,FL,9,0.05172983003858356,2,-0.08,Darren Soto,Likely R (flip),Likely R (flip),Likely R (flip),Tilt R (flip),Lean R (flip),Tilt R (flip),Likely R (flip),-0.08,cook_pvi,R+8,Darren Soto,Democrat,False
+FLORIDA,FL,10,0.1129869636271022,2,,,,,,,,,,0.1129869636271022,calculated_2022_2024,D+11,Maxwell Frost,Democrat,False
+FLORIDA,FL,11,-0.12066847643715431,2,-0.07,Daniel Webster (retiring),Solid R,Solid R,Safe R,Lean R,Lean R,Likely R,Likely R,-0.07,cook_pvi,R+7,Daniel Webster,Republican,False
+FLORIDA,FL,12,-0.20563521573770113,2,-0.07,Gus Bilirakis,Solid R,Solid R,Likely R,Likely R,Likely R,Solid R,Safe R,-0.07,cook_pvi,R+7,Gus M. Bilirakis,Republican,False
+FLORIDA,FL,13,-0.04326819820993169,2,-0.06,Anna Paulina Luna,Likely R,Likely R,Likely R,Likely R,Likely R,Likely R,Likely R,-0.06,cook_pvi,R+6,Anna Paulina Luna,Republican,False
+FLORIDA,FL,14,0.0748908360821608,2,-0.04,Kathy Castor,Lean R (flip),Lean R (flip),Lean R (flip),Tossup,Lean D,Tilt D,Lean D,-0.04,cook_pvi,R+4,Kathy Castor,Democrat,False
+FLORIDA,FL,15,-0.07218141815318493,2,-0.09,Laurel Lee,Solid R,Solid R,Safe R,Likely R,Safe R,Solid R,Safe R,-0.09,cook_pvi,R+9,Laurel M. Lee,Republican,False
+FLORIDA,FL,16,-0.10670271859517477,2,-0.06,Vern Buchanan (retiring),Solid R,Solid R,Likely R,Tilt R,Lean R,Likely R,Likely R,-0.06,cook_pvi,R+6,Vern Buchanan,Republican,False
+FLORIDA,FL,17,-0.13933314405852906,2,,,,,,,,,,-0.13933314405852906,calculated_2022_2024,R+14,W. Gregory Steube,Republican,False
+FLORIDA,FL,18,-0.20008241726299267,2,-0.08,Scott Franklin,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.08,cook_pvi,R+8,Scott Franklin,Republican,False
+FLORIDA,FL,19,-0.17017665233142745,2,,,,,,,,,,-0.17017665233142745,calculated_2022_2024,R+17,Byron Donalds,Republican,False
+FLORIDA,FL,20,0.22460826812221957,1,,,,,,,,,,0.22460826812221957,calculated_2022_2024,D+22,,,True
+FLORIDA,FL,21,-0.1252085492439579,2,-0.07,Brian Mast,Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Safe R,-0.07,cook_pvi,R+7,Brian J. Mast,Republican,False
+FLORIDA,FL,22,0.05175870652378728,2,-0.04,New seat,Lean R (flip),Tilt R (flip),Lean R (flip),Tossup,Tossup,Tilt R (flip),Lean R (flip),-0.04,cook_pvi,R+4,Lois Frankel,Democrat,False
+FLORIDA,FL,23,0.025738977302484645,2,,,,,,,,,,0.025738977302484645,calculated_2022_2024,D+3,Jared Moskowitz,Democrat,False
+FLORIDA,FL,24,0.2015655537218759,2,,,,,,,,,,0.2015655537218759,calculated_2022_2024,D+20,Frederica S. Wilson,Democrat,False
+FLORIDA,FL,25,0.049292757628196016,2,-0.03,Jared Moskowitz,Tossup,Tossup,Tossup,Tilt D,Lean D,Tilt D,Tossup,-0.03,cook_pvi,R+3,Debbie Wasserman Schultz,Democrat,False
+FLORIDA,FL,26,-0.20751771498817273,2,-0.07,Mario Diaz-Balart,Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Safe R,-0.07,cook_pvi,R+7,Mario Diaz-Balart,Republican,False
+FLORIDA,FL,27,-0.08690989816048553,2,-0.06,Maria Elvira Salazar,Likely R,Likely R,Likely R,Likely R,Likely R,Tilt R,Safe R,-0.06,cook_pvi,R+6,Maria Elvira Salazar,Republican,False
+FLORIDA,FL,28,-0.13983065486954974,2,,,,,,,,,,-0.13983065486954974,calculated_2022_2024,R+14,Carlos A. Gimenez,Republican,False
+GEORGIA,GA,1,-0.10422484545037602,2,-0.08,Buddy Carter (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.08,cook_pvi,R+8,"Earl L. ""Buddy"" Carter",Republican,False
+GEORGIA,GA,2,0.05794902499096821,2,,,,,,,,,,0.05794902499096821,calculated_2022_2024,D+6,"Sanford D. Bishop, Jr.",Democrat,False
+GEORGIA,GA,3,-0.17384309465533643,2,,,,,,,,,,-0.17384309465533643,calculated_2022_2024,R+17,Brian Jack,Republican,False
+GEORGIA,GA,4,0.2717758442747068,2,,,,,,,,,,0.2717758442747068,calculated_2022_2024,D+27,"Henry C. ""Hank"" Johnson, Jr.",Democrat,False
+GEORGIA,GA,5,0.34221845803014966,2,,,,,,,,,,0.34221845803014966,calculated_2022_2024,D+34,Nikema Williams,Democrat,False
+GEORGIA,GA,6,0.06374110632130903,2,,,,,,,,,,0.06374110632130903,calculated_2022_2024,D+6,Lucy McBath,Democrat,False
+GEORGIA,GA,7,-0.01846868193617987,2,,,,,,,,,,-0.01846868193617987,calculated_2022_2024,R+2,Richard McCormick,Republican,False
+GEORGIA,GA,8,-0.18603094275771645,2,,,,,,,,,,-0.18603094275771645,calculated_2022_2024,R+19,Austin Scott,Republican,False
+GEORGIA,GA,9,-0.20535952328231152,2,,,,,,,,,,-0.20535952328231152,calculated_2022_2024,R+21,Andrew S. Clyde,Republican,False
+GEORGIA,GA,10,-0.13649093537741025,2,-0.11,Mike Collins (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Solid R,Safe R,-0.11,cook_pvi,R+11,Mike Collins,Republican,False
+GEORGIA,GA,11,-0.14810411053064934,2,-0.12,Barry Loudermilk (retiring),Solid R,Solid R,Safe R,Likely R,Safe R,Solid R,Safe R,-0.12,cook_pvi,R+12,Barry Loudermilk,Republican,False
+GEORGIA,GA,12,-0.09814515646337862,2,,,,,,,,,,-0.09814515646337862,calculated_2022_2024,R+10,Rick W. Allen,Republican,False
+GEORGIA,GA,13,0.269476178859271,2,,,,,,,,,,0.269476178859271,calculated_2022_2024,D+27,,,True
+GEORGIA,GA,14,-0.14973368275289442,2,-0.19,Clay Fuller,Solid R,Solid R,Safe R,Likely R,Safe R,Solid R,Safe R,-0.19,cook_pvi,R+19,Clay Fuller,Republican,False
+HAWAII,HI,1,0.22915595050760557,2,,,,,,,,,,0.22915595050760557,calculated_2022_2024,D+23,Ed Case,Democrat,False
+HAWAII,HI,2,0.1642968917899118,2,,,,,,,,,,0.1642968917899118,calculated_2022_2024,D+16,Jill N. Tokuda,Democrat,False
+IDAHO,ID,1,-0.23185743015549895,2,,,,,,,,,,-0.23185743015549895,calculated_2022_2024,R+23,Russ Fulcher,Republican,False
+IDAHO,ID,2,-0.14881912968426125,2,,,,,,,,,,-0.14881912968426125,calculated_2022_2024,R+15,Michael K. Simpson,Republican,False
+ILLINOIS,IL,1,0.16587277343361195,2,,,,,,,,,,0.16587277343361195,calculated_2022_2024,D+17,Jonathan L. Jackson,Democrat,False
+ILLINOIS,IL,2,0.17487284995254515,2,,,,,,,,,,0.17487284995254515,calculated_2022_2024,D+17,Robin L. Kelly,Democrat,False
+ILLINOIS,IL,3,0.18037620086852313,2,,,,,,,,,,0.18037620086852313,calculated_2022_2024,D+18,Delia C. Ramirez,Democrat,False
+ILLINOIS,IL,4,0.212041882699827,2,,,,,,,,,,0.212041882699827,calculated_2022_2024,D+21,"Jesús G. ""Chuy"" García",Democrat,False
+ILLINOIS,IL,5,0.1998463229471883,2,,,,,,,,,,0.1998463229471883,calculated_2022_2024,D+20,Mike Quigley,Democrat,False
+ILLINOIS,IL,6,0.044277731861767866,2,,,,,,,,,,0.044277731861767866,calculated_2022_2024,D+4,Sean Casten,Democrat,False
+ILLINOIS,IL,7,0.2929185985502659,2,,,,,,,,,,0.2929185985502659,calculated_2022_2024,D+29,Danny K. Davis,Democrat,False
+ILLINOIS,IL,8,0.07115024794173475,2,,,,,,,,,,0.07115024794173475,calculated_2022_2024,D+7,Raja Krishnamoorthi,Democrat,False
+ILLINOIS,IL,9,0.20184997551290806,2,,,,,,,,,,0.20184997551290806,calculated_2022_2024,D+20,Janice D. Schakowsky,Democrat,False
+ILLINOIS,IL,10,0.11632815089712079,2,,,,,,,,,,0.11632815089712079,calculated_2022_2024,D+12,Bradley Scott Schneider,Democrat,False
+ILLINOIS,IL,11,0.061654145224108,2,,,,,,,,,,0.061654145224108,calculated_2022_2024,D+6,Bill Foster,Democrat,False
+ILLINOIS,IL,12,-0.2445326618080908,2,,,,,,,,,,-0.2445326618080908,calculated_2022_2024,R+24,Mike Bost,Republican,False
+ILLINOIS,IL,13,0.07508080342415918,2,,,,,,,,,,0.07508080342415918,calculated_2022_2024,D+8,Nikki Budzinski,Democrat,False
+ILLINOIS,IL,14,0.04775834463315698,2,,,,,,,,,,0.04775834463315698,calculated_2022_2024,D+5,Lauren Underwood,Democrat,False
+ILLINOIS,IL,15,-0.2292859728265279,2,,,,,,,,,,-0.2292859728265279,calculated_2022_2024,R+23,Mary E. Miller,Republican,False
+ILLINOIS,IL,16,-0.20520537896812416,2,,,,,,,,,,-0.20520537896812416,calculated_2022_2024,R+21,Darin LaHood,Republican,False
+ILLINOIS,IL,17,0.033490819600851374,2,,,,,,,,,,0.033490819600851374,calculated_2022_2024,D+3,Eric Sorensen,Democrat,False
+INDIANA,IN,1,0.03722058200896339,2,0.01,Frank J. Mrvan,Likely D,Likely D,Likely D,Likely D,Safe D,Likely D,Safe D,0.01,cook_pvi,D+1,Frank J. Mrvan,Democrat,False
+INDIANA,IN,2,-0.15373260636281652,2,,,,,,,,,,-0.15373260636281652,calculated_2022_2024,R+15,Rudy Yakym III,Republican,False
+INDIANA,IN,3,-0.17810797326687955,2,,,,,,,,,,-0.17810797326687955,calculated_2022_2024,R+18,Marlin A. Stutzman,Republican,False
+INDIANA,IN,4,-0.17815531599798518,2,,,,,,,,,,-0.17815531599798518,calculated_2022_2024,R+18,James R. Baird,Republican,False
+INDIANA,IN,5,-0.10301444366578605,2,-0.08,Victoria Spartz,Solid R,Solid R,Safe R,Safe R,Safe R,Likely R,Likely R,-0.08,cook_pvi,R+8,Victoria Spartz,Republican,False
+INDIANA,IN,6,-0.17047465556235905,2,,,,,,,,,,-0.17047465556235905,calculated_2022_2024,R+17,Jefferson Shreve,Republican,False
+INDIANA,IN,7,0.19577450915445838,2,,,,,,,,,,0.19577450915445838,calculated_2022_2024,D+20,André Carson,Democrat,False
+INDIANA,IN,8,-0.18531604023053916,2,,,,,,,,,,-0.18531604023053916,calculated_2022_2024,R+19,Mark B. Messmer,Republican,False
+INDIANA,IN,9,-0.15702207224963274,2,,,,,,,,,,-0.15702207224963274,calculated_2022_2024,R+16,Erin Houchin,Republican,False
+IOWA,IA,1,-0.016071122475458166,2,-0.04,Mariannette Miller-Meeks,Tossup,Tossup,Tossup,Tossup,Lean D (flip),Lean D (flip),Lean D (flip),-0.04,cook_pvi,R+4,Mariannette Miller-Meeks,Republican,False
+IOWA,IA,2,-0.058634558321825486,2,-0.04,Ashley Hinson (retiring),Likely R,Likely R,Lean R,Tilt R,Tossup,Tilt R,Lean R,-0.04,cook_pvi,R+4,Ashley Hinson,Republican,False
+IOWA,IA,3,-0.009878613457588448,2,-0.02,Zach Nunn,Tossup,Tilt R,Tossup,Tossup,Tossup,Tilt D (flip),Lean D (flip),-0.02,cook_pvi,R+2,Zachary Nunn,Republican,False
+IOWA,IA,4,-0.17907996419377928,2,,,,,,,,,,-0.17907996419377928,calculated_2022_2024,R+18,Randy Feenstra,Republican,False
+KANSAS,KS,1,-0.1825819268993437,2,,,,,,,,,,-0.1825819268993437,calculated_2022_2024,R+18,Tracey Mann,Republican,False
+KANSAS,KS,2,-0.08629140249635989,2,-0.1,Derek Schmidt,Solid R,Solid R,Safe R,Safe R,Safe R,Likely R,Safe R,-0.1,cook_pvi,R+10,Derek Schmidt,Republican,False
+KANSAS,KS,3,0.06061035181472696,2,0.02,Sharice Davids,Solid D,Solid D,Likely D,Safe D,Safe D,Solid D,Safe D,0.02,cook_pvi,D+2,Sharice Davids,Democrat,False
+KANSAS,KS,4,-0.14052655647672976,2,,,,,,,,,,-0.14052655647672976,calculated_2022_2024,R+14,Ron Estes,Republican,False
+KENTUCKY,KY,1,-0.24666529078107147,2,,,,,,,,,,-0.24666529078107147,calculated_2022_2024,R+25,James Comer,Republican,False
+KENTUCKY,KY,2,-0.2233642134833786,2,,,,,,,,,,-0.2233642134833786,calculated_2022_2024,R+22,Brett Guthrie,Republican,False
+KENTUCKY,KY,3,0.12120356005314437,2,,,,,,,,,,0.12120356005314437,calculated_2022_2024,D+12,Morgan McGarvey,Democrat,False
+KENTUCKY,KY,4,-0.21200847695740793,2,,,,,,,,,,-0.21200847695740793,calculated_2022_2024,R+21,Thomas Massie,Republican,False
+KENTUCKY,KY,5,-0.2844403220021401,2,,,,,,,,,,-0.2844403220021401,calculated_2022_2024,R+28,Harold Rogers,Republican,False
+KENTUCKY,KY,6,-0.13920111602140056,2,-0.07,Andy Barr (retiring),Solid R,Solid R,Likely R,Lean R,Likely R,Likely R,Likely R,-0.07,cook_pvi,R+7,Andy Barr,Republican,False
+LOUISIANA,LA,1,-0.24764642962532354,2,,,,,,,,,,-0.24764642962532354,calculated_2022_2024,R+25,Steve Scalise,Republican,False
+LOUISIANA,LA,2,0.24169301551146832,2,,,,,,,,,,0.24169301551146832,calculated_2022_2024,D+24,Troy A. Carter,Democrat,False
+LOUISIANA,LA,3,-0.2700308180281572,2,,,,,,,,,,-0.2700308180281572,calculated_2022_2024,R+27,Clay Higgins,Republican,False
+LOUISIANA,LA,4,-0.2485664242582103,2,,,,,,,,,,-0.2485664242582103,calculated_2022_2024,R+25,Mike Johnson,Republican,False
+LOUISIANA,LA,5,-0.24688160871754827,2,,,,,,,,,,-0.24688160871754827,calculated_2022_2024,R+25,Julia Letlow,Republican,False
+LOUISIANA,LA,6,-0.06229031652697764,2,,,,,,,,,,-0.06229031652697764,calculated_2022_2024,R+6,Cleo Fields,Democrat,False
+MAINE,ME,1,0.12491314463885406,2,,,,,,,,,,0.12491314463885406,calculated_2022_2024,D+12,Chellie Pingree,Democrat,False
+MAINE,ME,2,0.01841597405321249,2,-0.04,Jared Golden (retiring),Likely R (flip),Likely R (flip),Lean R (flip),Lean R (flip),Lean D,Tossup,Tossup,-0.04,cook_pvi,R+4,Jared F. Golden,Democrat,False
+MARYLAND,MD,1,-0.08445161291289605,2,,,,,,,,,,-0.08445161291289605,calculated_2022_2024,R+8,Andy Harris,Republican,False
+MARYLAND,MD,2,0.09569142824596727,2,,,,,,,,,,0.09569142824596727,calculated_2022_2024,D+10,"Johnny Olszewski, Jr.",Democrat,False
+MARYLAND,MD,3,0.10778380714493957,2,,,,,,,,,,0.10778380714493957,calculated_2022_2024,D+11,Sarah Elfreth,Democrat,False
+MARYLAND,MD,4,0.39667638882673634,2,,,,,,,,,,0.39667638882673634,calculated_2022_2024,D+40,Glenn Ivey,Democrat,False
+MARYLAND,MD,5,0.17101701641045236,2,,,,,,,,,,0.17101701641045236,calculated_2022_2024,D+17,Steny H. Hoyer,Democrat,False
+MARYLAND,MD,6,0.04122042706271267,2,,,,,,,,,,0.04122042706271267,calculated_2022_2024,D+4,April McClain Delaney,Democrat,False
+MARYLAND,MD,7,0.3245625623853215,2,,,,,,,,,,0.3245625623853215,calculated_2022_2024,D+32,Kweisi Mfume,Democrat,False
+MARYLAND,MD,8,0.30393898172160166,2,,,,,,,,,,0.30393898172160166,calculated_2022_2024,D+30,Jamie Raskin,Democrat,False
+MASSACHUSETTS,MA,1,0.18428918133664324,2,,,,,,,,,,0.18428918133664324,calculated_2022_2024,D+18,Richard E. Neal,Democrat,False
+MASSACHUSETTS,MA,2,0.20776577185690553,2,,,,,,,,,,0.20776577185690553,calculated_2022_2024,D+21,James P. McGovern,Democrat,False
+MASSACHUSETTS,MA,3,0.19422065083198597,2,,,,,,,,,,0.19422065083198597,calculated_2022_2024,D+19,Lori Trahan,Democrat,False
+MASSACHUSETTS,MA,4,0.2514335757417897,2,,,,,,,,,,0.2514335757417897,calculated_2022_2024,D+25,Jake Auchincloss,Democrat,False
+MASSACHUSETTS,MA,5,0.24667877965488844,2,,,,,,,,,,0.24667877965488844,calculated_2022_2024,D+25,Katherine M. Clark,Democrat,False
+MASSACHUSETTS,MA,6,0.19712968340506032,2,,,,,,,,,,0.19712968340506032,calculated_2022_2024,D+20,Seth Moulton,Democrat,False
+MASSACHUSETTS,MA,7,0.30063476710940373,2,,,,,,,,,,0.30063476710940373,calculated_2022_2024,D+30,Ayanna Pressley,Democrat,False
+MASSACHUSETTS,MA,8,0.20343174099799505,2,,,,,,,,,,0.20343174099799505,calculated_2022_2024,D+20,Stephen F. Lynch,Democrat,False
+MASSACHUSETTS,MA,9,0.08001549526068924,2,,,,,,,,,,0.08001549526068924,calculated_2022_2024,D+8,William R. Keating,Democrat,False
+MICHIGAN,MI,1,-0.11117542397870869,2,,,,,,,,,,-0.11117542397870869,calculated_2022_2024,R+11,Jack Bergman,Republican,False
+MICHIGAN,MI,2,-0.15989530393145782,2,,,,,,,,,,-0.15989530393145782,calculated_2022_2024,R+16,John R. Moolenaar,Republican,False
+MICHIGAN,MI,3,0.06013861995827513,2,0.04,Hillary Scholten,Solid D,Likely D,Safe D,Safe D,Safe D,Solid D,Safe D,0.04,cook_pvi,D+4,Hillary J. Scholten,Democrat,False
+MICHIGAN,MI,4,-0.059009764789063446,2,-0.03,Bill Huizenga,Likely R,Lean R,Lean R,Tossup,Lean R,Lean R,Tossup,-0.03,cook_pvi,R+3,Bill Huizenga,Republican,False
+MICHIGAN,MI,5,-0.1526246292425605,2,,,,,,,,,,-0.1526246292425605,calculated_2022_2024,R+15,Tim Walberg,Republican,False
+MICHIGAN,MI,6,0.15050496830497795,2,,,,,,,,,,0.15050496830497795,calculated_2022_2024,D+15,Debbie Dingell,Democrat,False
+MICHIGAN,MI,7,0.005645714223959486,2,0.0,Tom Barrett,Tossup,Tossup,Tossup,Tossup,Lean D (flip),Tilt D (flip),Lean D (flip),0.0,cook_pvi,EVEN,Tom Barrett,Republican,False
+MICHIGAN,MI,8,0.04549675488366706,2,-0.01,Kristen McDonald Rivet,Lean D,Likely D,Likely D,Likely D,Safe D,Likely D,Safe D,-0.01,cook_pvi,R+1,Kristen McDonald Rivet,Democrat,False
+MICHIGAN,MI,9,-0.1744705117334321,2,,,,,,,,,,-0.1744705117334321,calculated_2022_2024,R+17,Lisa C. McClain,Republican,False
+MICHIGAN,MI,10,-0.01577448467663442,2,-0.03,John James (retiring),Lean R,Tilt R,Tossup,Tossup,Likely D (flip),Tilt D (flip),Lean D (flip),-0.03,cook_pvi,R+3,John James,Republican,False
+MICHIGAN,MI,11,0.10557820899776771,2,,,,,,,,,,0.10557820899776771,calculated_2022_2024,D+11,Haley M. Stevens,Democrat,False
+MICHIGAN,MI,12,0.23250457092388088,2,,,,,,,,,,0.23250457092388088,calculated_2022_2024,D+23,Rashida Tlaib,Democrat,False
+MICHIGAN,MI,13,0.24370380701846972,2,,,,,,,,,,0.24370380701846972,calculated_2022_2024,D+24,Shri Thanedar,Democrat,False
+MINNESOTA,MN,1,-0.07129984712158666,2,-0.06,Brad Finstad,Solid R,Solid R,Likely R,Lean R,Likely R,Lean R,Likely R,-0.06,cook_pvi,R+6,Brad Finstad,Republican,False
+MINNESOTA,MN,2,0.049413730555541546,2,0.03,Angie Craig (retiring),Likely D,Likely D,Likely D,Likely D,Safe D,Solid D,Safe D,0.03,cook_pvi,D+3,Angie Craig,Democrat,False
+MINNESOTA,MN,3,0.091932238432818,2,,,,,,,,,,0.091932238432818,calculated_2022_2024,D+9,Kelly Morrison,Democrat,False
+MINNESOTA,MN,4,0.1767131668583105,2,,,,,,,,,,0.1767131668583105,calculated_2022_2024,D+18,Betty McCollum,Democrat,False
+MINNESOTA,MN,5,0.25323634152588786,2,,,,,,,,,,0.25323634152588786,calculated_2022_2024,D+25,Ilhan Omar,Democrat,False
+MINNESOTA,MN,6,-0.12180748850572681,2,,,,,,,,,,-0.12180748850572681,calculated_2022_2024,R+12,Tom Emmer,Republican,False
+MINNESOTA,MN,7,-0.2051822813438994,2,,,,,,,,,,-0.2051822813438994,calculated_2022_2024,R+21,Michelle Fischbach,Republican,False
+MINNESOTA,MN,8,-0.074988154931002,2,-0.07,Pete Stauber,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.07,cook_pvi,R+7,Pete Stauber,Republican,False
+MISSISSIPPI,MS,1,-0.2124839233122987,2,,,,,,,,,,-0.2124839233122987,calculated_2022_2024,R+21,Trent Kelly,Republican,False
+MISSISSIPPI,MS,2,0.1120190627879315,2,,,,,,,,,,0.1120190627879315,calculated_2022_2024,D+11,Bennie G. Thompson,Democrat,False
+MISSISSIPPI,MS,3,-0.2272565419404469,2,,,,,,,,,,-0.2272565419404469,calculated_2022_2024,R+23,Michael Guest,Republican,False
+MISSISSIPPI,MS,4,-0.24271887889806046,2,,,,,,,,,,-0.24271887889806046,calculated_2022_2024,R+24,Mike Ezell,Republican,False
+MISSOURI,MO,1,0.278846107355904,2,,,,,,,,,,0.278846107355904,calculated_2022_2024,D+28,Wesley Bell,Democrat,False
+MISSOURI,MO,2,-0.05971330940618588,2,-0.06,Ann Wagner,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.06,cook_pvi,R+6,Ann Wagner,Republican,False
+MISSOURI,MO,3,-0.14143446823888578,2,,,,,,,,,,-0.14143446823888578,calculated_2022_2024,R+14,"Robert F. Onder, Jr.",Republican,False
+MISSOURI,MO,4,-0.22841106965991184,2,,,,,,,,,,-0.22841106965991184,calculated_2022_2024,R+23,Mark Alford,Republican,False
+MISSOURI,MO,5,0.12600604726713655,2,-0.09,Emanuel Cleaver,Solid R (flip),Solid R (flip),Safe R (flip),Lean R (flip),Lean R (flip),Likely R (flip),Likely R,-0.09,cook_pvi,R+9,Emanuel Cleaver,Democrat,False
+MISSOURI,MO,6,-0.22016286670700796,2,,,,,,,,,,-0.22016286670700796,calculated_2022_2024,R+22,Sam Graves,Republican,False
+MISSOURI,MO,7,-0.2271591310008002,2,,,,,,,,,,-0.2271591310008002,calculated_2022_2024,R+23,Eric Burlison,Republican,False
+MISSOURI,MO,8,-0.27543262380780414,2,,,,,,,,,,-0.27543262380780414,calculated_2022_2024,R+28,Jason Smith,Republican,False
+MONTANA,MT,1,-0.02659460948119549,2,-0.05,Ryan Zinke (retiring),Likely R,Likely R,Likely R,Tilt R,Lean D (flip),Tilt R,Lean R,-0.05,cook_pvi,R+5,Ryan K. Zinke,Republican,False
+MONTANA,MT,2,-0.19712409331912006,2,,,,,,,,,,-0.19712409331912006,calculated_2022_2024,R+20,Troy Downing,Republican,False
+NEBRASKA,NE,1,-0.08863941521056881,2,-0.06,Mike Flood,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.06,cook_pvi,R+6,Mike Flood,Republican,False
+NEBRASKA,NE,2,-0.009869598237774307,2,0.03,Don Bacon (retiring),Lean D (flip),Tilt D (flip),Lean D (flip),Lean D (flip),Safe D (flip),Likely D (flip),Safe D (flip),0.03,cook_pvi,D+3,Don Bacon,Republican,False
+NEBRASKA,NE,3,-0.31673051709388506,2,,,,,,,,,,-0.31673051709388506,calculated_2022_2024,R+32,Adrian Smith,Republican,False
+NEVADA,NV,1,0.035260215986602006,2,0.02,Dina Titus,Likely D,Lean D,Likely D,Lean D,Safe D,Likely D,Safe D,0.02,cook_pvi,D+2,Dina Titus,Democrat,False
+NEVADA,NV,2,-0.1797812982172247,2,-0.07,Mark Amodei (retiring),Solid R,Solid R,Safe R,Lean R,Likely R,Lean R,Likely R,-0.07,cook_pvi,R+7,Mark E. Amodei,Republican,False
+NEVADA,NV,3,0.018211659537384406,2,0.01,Susie Lee,Lean D,Lean D,Lean D,Likely D,Safe D,Likely D,Safe D,0.01,cook_pvi,D+1,Susie Lee,Democrat,False
+NEVADA,NV,4,0.034303742774655144,2,0.02,Steven Horsford,Likely D,Likely D,Likely D,Likely D,Safe D,Likely D,Safe D,0.02,cook_pvi,D+2,Steven Horsford,Democrat,False
+NEW HAMPSHIRE,NH,1,0.04192343860868103,2,0.02,Chris Pappas (retiring),Likely D,Lean D,Lean D,Likely D,Safe D,Likely D,Likely D,0.02,cook_pvi,D+2,Chris Pappas,Democrat,False
+NEW HAMPSHIRE,NH,2,0.04569025037966612,2,0.02,Maggie Goodlander,Likely D,Likely D,Likely D,Safe D,Safe D,Solid D,Safe D,0.02,cook_pvi,D+2,Maggie Goodlander,Democrat,False
+NEW JERSEY,NJ,1,0.11660179103207824,2,,,,,,,,,,0.11660179103207824,calculated_2022_2024,D+12,Donald Norcross,Democrat,False
+NEW JERSEY,NJ,2,-0.08893061977617617,2,-0.05,Jeff Van Drew,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.05,cook_pvi,R+5,Jefferson Van Drew,Republican,False
+NEW JERSEY,NJ,3,0.05318547484825953,2,,,,,,,,,,0.05318547484825953,calculated_2022_2024,D+5,"Herbert C. Conaway, Jr.",Democrat,False
+NEW JERSEY,NJ,4,-0.17916887920718574,2,,,,,,,,,,-0.17916887920718574,calculated_2022_2024,R+18,Christopher H. Smith,Republican,False
+NEW JERSEY,NJ,5,0.05652662986052748,2,,,,,,,,,,0.05652662986052748,calculated_2022_2024,D+6,Josh Gottheimer,Democrat,False
+NEW JERSEY,NJ,6,0.08394889377748649,2,,,,,,,,,,0.08394889377748649,calculated_2022_2024,D+8,"Frank Pallone, Jr.",Democrat,False
+NEW JERSEY,NJ,7,-0.019335842124304836,2,0.0,Thomas Kean Jr.,Tossup,Tilt D (flip),Tossup,Tilt D (flip),Lean D (flip),Lean D (flip),Lean D (flip),0.0,cook_pvi,EVEN,"Thomas H. Kean, Jr.",Republican,False
+NEW JERSEY,NJ,8,0.19607280353594098,2,,,,,,,,,,0.19607280353594098,calculated_2022_2024,D+20,Robert Menendez,Democrat,False
+NEW JERSEY,NJ,9,0.042993261765486845,2,0.02,Nellie Pou,Likely D,Lean D,Lean D,Likely D,Safe D,Solid D,Safe D,0.02,cook_pvi,D+2,Nellie Pou,Democrat,False
+NEW JERSEY,NJ,10,0.2838014217966487,2,,,,,,,,,,0.2838014217966487,calculated_2022_2024,D+28,LaMonica McIver,Democrat,False
+NEW JERSEY,NJ,11,0.08633182174627119,2,,,,,,,,,,0.08633182174627119,calculated_2022_2024,D+9,Analilia Mejia,Democrat,False
+NEW JERSEY,NJ,12,0.1335400644647861,2,,,,,,,,,,0.1335400644647861,calculated_2022_2024,D+13,Bonnie Watson Coleman,Democrat,False
+NEW MEXICO,NM,1,0.062062934983125206,2,,,,,,,,,,0.062062934983125206,calculated_2022_2024,D+6,Melanie A. Stansbury,Democrat,False
+NEW MEXICO,NM,2,0.013646338925748347,2,0.0,Gabe Vasquez,Lean D,Tilt D,Lean D,Likely D,Safe D,Likely D,Safe D,0.0,cook_pvi,EVEN,Gabe Vasquez,Democrat,False
+NEW MEXICO,NM,3,0.07364748163758644,2,,,,,,,,,,0.07364748163758644,calculated_2022_2024,D+7,Teresa Leger Fernandez,Democrat,False
+NEW YORK,NY,1,-0.0521798526715144,2,-0.04,Nick LaLota,Solid R,Solid R,Likely R,Likely R,Lean R,Lean R,Lean R,-0.04,cook_pvi,R+4,Nick LaLota,Republican,False
+NEW YORK,NY,2,-0.1010390799046885,2,-0.06,Andrew Garbarino,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.06,cook_pvi,R+6,Andrew R. Garbarino,Republican,False
+NEW YORK,NY,3,-0.00844782813821049,2,0.0,Tom Suozzi,Lean D,Lean D,Lean D,Lean D,Safe D,Likely D,Likely D,0.0,cook_pvi,EVEN,Thomas R. Suozzi,Democrat,False
+NEW YORK,NY,4,-0.0018088740903299816,2,0.02,Laura Gillen,Lean D,Tilt D,Lean D,Lean D,Safe D,Likely D,Safe D,0.02,cook_pvi,D+2,Laura Gillen,Democrat,False
+NEW YORK,NY,5,0.251579969840759,2,,,,,,,,,,0.251579969840759,calculated_2022_2024,D+25,Gregory W. Meeks,Democrat,False
+NEW YORK,NY,6,0.12979655067297657,2,,,,,,,,,,0.12979655067297657,calculated_2022_2024,D+13,Grace Meng,Democrat,False
+NEW YORK,NY,7,0.29540023978727753,2,,,,,,,,,,0.29540023978727753,calculated_2022_2024,D+30,Nydia M. Velázquez,Democrat,False
+NEW YORK,NY,8,0.23698729082962106,2,,,,,,,,,,0.23698729082962106,calculated_2022_2024,D+24,Hakeem S. Jeffries,Democrat,False
+NEW YORK,NY,9,0.2802771500784758,2,,,,,,,,,,0.2802771500784758,calculated_2022_2024,D+28,Yvette D. Clarke,Democrat,False
+NEW YORK,NY,10,0.34778757100864816,2,,,,,,,,,,0.34778757100864816,calculated_2022_2024,D+35,Daniel S. Goldman,Democrat,False
+NEW YORK,NY,11,-0.12789566381308934,2,,,,,,,,,,-0.12789566381308934,calculated_2022_2024,R+13,Nicole Malliotakis,Republican,False
+NEW YORK,NY,12,0.31384804627216023,2,,,,,,,,,,0.31384804627216023,calculated_2022_2024,D+31,Jerrold Nadler,Democrat,False
+NEW YORK,NY,13,0.29413031596106903,2,,,,,,,,,,0.29413031596106903,calculated_2022_2024,D+29,Adriano Espaillat,Democrat,False
+NEW YORK,NY,14,0.20782707561767227,2,,,,,,,,,,0.20782707561767227,calculated_2022_2024,D+21,Alexandria Ocasio-Cortez,Democrat,False
+NEW YORK,NY,15,0.30718589479511216,2,,,,,,,,,,0.30718589479511216,calculated_2022_2024,D+31,Ritchie Torres,Democrat,False
+NEW YORK,NY,16,0.18085334964867722,2,,,,,,,,,,0.18085334964867722,calculated_2022_2024,D+18,George Latimer,Democrat,False
+NEW YORK,NY,17,-0.016265172680163892,2,0.01,Mike Lawler,Tossup,Tossup,Lean R,Tossup,Lean D (flip),Lean D (flip),Lean D (flip),0.01,cook_pvi,D+1,Michael Lawler,Republican,False
+NEW YORK,NY,18,0.040670587848082085,2,,,,,,,,,,0.040670587848082085,calculated_2022_2024,D+4,Patrick Ryan,Democrat,False
+NEW YORK,NY,19,0.0030677602452330033,2,0.01,Josh Riley,Lean D,Lean D,Lean D,Likely D,Safe D,Likely D,Safe D,0.01,cook_pvi,D+1,Josh Riley,Democrat,False
+NEW YORK,NY,20,0.08245221633543809,2,,,,,,,,,,0.08245221633543809,calculated_2022_2024,D+8,Paul Tonko,Democrat,False
+NEW YORK,NY,21,-0.10823465669234492,2,-0.1,Elise Stefanik (retiring),Solid R,Solid R,Safe R,Lean R,Likely R,Likely R,Safe R,-0.1,cook_pvi,R+10,Elise M. Stefanik,Republican,False
+NEW YORK,NY,22,0.021789301252343546,2,,,,,,,,,,0.021789301252343546,calculated_2022_2024,D+2,John W. Mannion,Democrat,False
+NEW YORK,NY,23,-0.15214787126343998,2,,,,,,,,,,-0.15214787126343998,calculated_2022_2024,R+15,Nicholas A. Langworthy,Republican,False
+NEW YORK,NY,24,-0.15542378808613327,2,,,,,,,,,,-0.15542378808613327,calculated_2022_2024,R+16,Claudia Tenney,Republican,False
+NEW YORK,NY,25,0.07487082422751468,2,,,,,,,,,,0.07487082422751468,calculated_2022_2024,D+7,Joseph D. Morelle,Democrat,False
+NEW YORK,NY,26,0.14716079952768685,2,,,,,,,,,,0.14716079952768685,calculated_2022_2024,D+15,Timothy M. Kennedy,Democrat,False
+NORTH CAROLINA,NC,1,0.01758472187294252,2,-0.05,Don Davis,Lean R (flip),Lean R (flip),Lean R (flip),Tossup,Tossup,Tossup,Lean D,-0.05,cook_pvi,R+5,Donald G. Davis,Democrat,False
+NORTH CAROLINA,NC,2,0.1633348550494963,2,,,,,,,,,,0.1633348550494963,calculated_2022_2024,D+16,Deborah K. Ross,Democrat,False
+NORTH CAROLINA,NC,3,-0.20808096435093903,2,-0.06,Greg Murphy,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.06,cook_pvi,R+6,Gregory F. Murphy,Republican,False
+NORTH CAROLINA,NC,4,0.20258100175177762,2,,,,,,,,,,0.20258100175177762,calculated_2022_2024,D+20,Valerie P. Foushee,Democrat,False
+NORTH CAROLINA,NC,5,-0.11169389707503116,2,,,,,,,,,,-0.11169389707503116,calculated_2022_2024,R+11,Virginia Foxx,Republican,False
+NORTH CAROLINA,NC,6,-0.10120198876552522,2,,,,,,,,,,-0.10120198876552522,calculated_2022_2024,R+10,Addison P. McDowell,Republican,False
+NORTH CAROLINA,NC,7,-0.0800749047515964,2,-0.07,David Rouzer,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.07,cook_pvi,R+7,David Rouzer,Republican,False
+NORTH CAROLINA,NC,8,-0.1461599388593478,2,,,,,,,,,,-0.1461599388593478,calculated_2022_2024,R+15,Mark Harris,Republican,False
+NORTH CAROLINA,NC,9,-0.080368224134928,2,-0.08,Richard Hudson,Solid R,Solid R,Safe R,Lean R,Safe R,Likely R,Likely R,-0.08,cook_pvi,R+8,Richard Hudson,Republican,False
+NORTH CAROLINA,NC,10,-0.16235387805774776,2,,,,,,,,,,-0.16235387805774776,calculated_2022_2024,R+16,Pat Harrigan,Republican,False
+NORTH CAROLINA,NC,11,-0.05602764287586359,2,-0.05,Chuck Edwards,Likely R,Lean R,Lean R,Tossup,Likely R,Tossup,Lean R,-0.05,cook_pvi,R+5,Chuck Edwards,Republican,False
+NORTH CAROLINA,NC,12,0.18526246974164323,2,,,,,,,,,,0.18526246974164323,calculated_2022_2024,D+19,Alma S. Adams,Democrat,False
+NORTH CAROLINA,NC,13,-0.03381748304465074,2,-0.08,Brad Knott,Solid R,Solid R,Safe R,Likely R,Safe R,Likely R,Likely R,-0.08,cook_pvi,R+8,Brad Knott,Republican,False
+NORTH CAROLINA,NC,14,-0.0003592787804878872,2,-0.08,Tim Moore,Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Safe R,-0.08,cook_pvi,R+8,Tim Moore,Republican,False
+NORTH DAKOTA,ND,0,-0.22115050829201136,2,,,,,,,,,,-0.22115050829201136,calculated_2022_2024,R+22,Julie Fedorchak,Republican,False
+OHIO,OH,1,0.03814276159258545,2,-0.01,Greg Landsman,Lean D,Tilt D,Lean D,Likely D,Likely D,Likely D,Safe D,-0.01,cook_pvi,R+1,Greg Landsman,Democrat,False
+OHIO,OH,2,-0.2388887547832667,2,,,,,,,,,,-0.2388887547832667,calculated_2022_2024,R+24,David J. Taylor,Republican,False
+OHIO,OH,3,0.2074153694575025,2,,,,,,,,,,0.2074153694575025,calculated_2022_2024,D+21,Joyce Beatty,Democrat,False
+OHIO,OH,4,-0.18684480558071256,2,,,,,,,,,,-0.18684480558071256,calculated_2022_2024,R+19,Jim Jordan,Republican,False
+OHIO,OH,5,-0.1706635307543781,2,,,,,,,,,,-0.1706635307543781,calculated_2022_2024,R+17,Robert E. Latta,Republican,False
+OHIO,OH,6,-0.17088889139067565,2,,,,,,,,,,-0.17088889139067565,calculated_2022_2024,R+17,Michael A. Rulli,Republican,False
+OHIO,OH,7,-0.0682341319174207,2,-0.05,Max Miller,Solid R,Likely R,Likely R,Likely R,Likely R,Lean R,Likely R,-0.05,cook_pvi,R+5,Max L. Miller,Republican,False
+OHIO,OH,8,-0.13580977361605517,2,-0.12,Warren Davidson,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Likely R,-0.12,cook_pvi,R+12,Warren Davidson,Republican,False
+OHIO,OH,9,0.036256590526035304,2,-0.05,Marcy Kaptur,Tossup,Tilt R (flip),Tossup,Tilt D,Tossup,Tilt D,Likely D,-0.05,cook_pvi,R+5,Marcy Kaptur,Democrat,False
+OHIO,OH,10,-0.10443172006718873,2,-0.04,Mike Turner,Solid R,Solid R,Safe R,Likely R,Lean R,Likely R,Likely R,-0.04,cook_pvi,R+4,Michael R. Turner,Republican,False
+OHIO,OH,11,0.2899669995120498,2,,,,,,,,,,0.2899669995120498,calculated_2022_2024,D+29,Shontel M. Brown,Democrat,False
+OHIO,OH,12,-0.18743461177068185,2,,,,,,,,,,-0.18743461177068185,calculated_2022_2024,R+19,Troy Balderson,Republican,False
+OHIO,OH,13,0.020341632363454487,2,0.02,Emilia Sykes,Likely D,Solid D,Likely D,Likely D,Safe D,Solid D,Safe D,0.02,cook_pvi,D+2,Emilia Strong Sykes,Democrat,False
+OHIO,OH,14,-0.12435250378013257,2,,,,,,,,,,-0.12435250378013257,calculated_2022_2024,R+12,David P. Joyce,Republican,False
+OHIO,OH,15,-0.06566373012201371,2,-0.05,Mike Carey,Solid R,Solid R,Safe R,Likely R,Lean R,Likely R,Lean R,-0.05,cook_pvi,R+5,Mike Carey,Republican,False
+OKLAHOMA,OK,1,-0.1358212354932389,2,-0.11,Kevin Hern (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Solid R,Safe R,-0.11,cook_pvi,R+11,Kevin Hern,Republican,False
+OKLAHOMA,OK,2,-0.2643961638604636,2,,,,,,,,,,-0.2643961638604636,calculated_2022_2024,R+26,Josh Brecheen,Republican,False
+OKLAHOMA,OK,3,-0.24626326708732665,2,,,,,,,,,,-0.24626326708732665,calculated_2022_2024,R+25,Frank D. Lucas,Republican,False
+OKLAHOMA,OK,4,-0.1811526845565163,2,,,,,,,,,,-0.1811526845565163,calculated_2022_2024,R+18,Tom Cole,Republican,False
+OKLAHOMA,OK,5,-0.10804535662821599,2,-0.09,Stephanie Bice,Solid R,Solid R,Safe R,Likely R,Safe R,Likely R,Safe R,-0.09,cook_pvi,R+9,Stephanie I. Bice,Republican,False
+OREGON,OR,1,0.19629135177086726,2,,,,,,,,,,0.19629135177086726,calculated_2022_2024,D+20,Suzanne Bonamici,Democrat,False
+OREGON,OR,2,-0.166908180903619,2,,,,,,,,,,-0.166908180903619,calculated_2022_2024,R+17,Cliff Bentz,Republican,False
+OREGON,OR,3,0.2290833309916256,2,,,,,,,,,,0.2290833309916256,calculated_2022_2024,D+23,Maxine Dexter,Democrat,False
+OREGON,OR,4,0.0416823903980133,2,,,,,,,,,,0.0416823903980133,calculated_2022_2024,D+4,Val T. Hoyle,Democrat,False
+OREGON,OR,5,0.0035846351118497266,2,0.04,Janelle Bynum,Likely D,Solid D,Likely D,Safe D,Safe D,Solid D,Safe D,0.04,cook_pvi,D+4,Janelle S. Bynum,Democrat,False
+OREGON,OR,6,0.02487194604508064,2,,,,,,,,,,0.02487194604508064,calculated_2022_2024,D+2,Andrea Salinas,Democrat,False
+PENNSYLVANIA,PA,1,-0.05491774628297971,2,0.01,Brian Fitzpatrick,Likely R,Lean R,Lean R,Tossup,Lean R,Tilt R,Lean D (flip),0.01,cook_pvi,D+1,Brian K. Fitzpatrick,Republican,False
+PENNSYLVANIA,PA,2,0.23699526182429487,2,,,,,,,,,,0.23699526182429487,calculated_2022_2024,D+24,Brendan F. Boyle,Democrat,False
+PENNSYLVANIA,PA,3,0.2514335757417897,2,,,,,,,,,,0.2514335757417897,calculated_2022_2024,D+25,Dwight Evans,Democrat,False
+PENNSYLVANIA,PA,4,0.10321621571547113,2,,,,,,,,,,0.10321621571547113,calculated_2022_2024,D+10,Madeleine Dean,Democrat,False
+PENNSYLVANIA,PA,5,0.15328391251601137,2,,,,,,,,,,0.15328391251601137,calculated_2022_2024,D+15,Mary Gay Scanlon,Democrat,False
+PENNSYLVANIA,PA,6,0.07400369173897997,2,,,,,,,,,,0.07400369173897997,calculated_2022_2024,D+7,Chrissy Houlahan,Democrat,False
+PENNSYLVANIA,PA,7,0.003830789977376292,2,-0.01,Ryan Mackenzie,Tossup,Tossup,Tossup,Tossup,Tossup,Lean D (flip),Lean D (flip),-0.01,cook_pvi,R+1,Ryan Mackenzie,Republican,False
+PENNSYLVANIA,PA,8,0.0034972566948659467,2,-0.04,Rob Bresnahan,Tossup,Tossup,Lean R,Tossup,Tossup,Tossup,Tossup,-0.04,cook_pvi,R+4,"Robert P. Bresnahan, Jr.",Republican,False
+PENNSYLVANIA,PA,9,-0.19767023431369019,2,,,,,,,,,,-0.19767023431369019,calculated_2022_2024,R+20,Daniel Meuser,Republican,False
+PENNSYLVANIA,PA,10,-0.020894438561289613,2,-0.03,Scott Perry,Tossup,Tossup,Tossup,Tossup,Lean D (flip),Lean D (flip),Likely D (flip),-0.03,cook_pvi,R+3,Scott Perry,Republican,False
+PENNSYLVANIA,PA,11,-0.12077739166678703,2,,,,,,,,,,-0.12077739166678703,calculated_2022_2024,R+12,Lloyd Smucker,Republican,False
+PENNSYLVANIA,PA,12,0.06447704321930348,2,,,,,,,,,,0.06447704321930348,calculated_2022_2024,D+6,Summer L. Lee,Democrat,False
+PENNSYLVANIA,PA,13,-0.24456398014905487,2,,,,,,,,,,-0.24456398014905487,calculated_2022_2024,R+24,John Joyce,Republican,False
+PENNSYLVANIA,PA,14,-0.20643258571777098,2,,,,,,,,,,-0.20643258571777098,calculated_2022_2024,R+21,Guy Reschenthaler,Republican,False
+PENNSYLVANIA,PA,15,-0.20559132748077313,2,,,,,,,,,,-0.20559132748077313,calculated_2022_2024,R+21,Glenn Thompson,Republican,False
+PENNSYLVANIA,PA,16,-0.11364113206150483,2,,,,,,,,,,-0.11364113206150483,calculated_2022_2024,R+11,Mike Kelly,Republican,False
+PENNSYLVANIA,PA,17,0.037772703058215285,2,,,,,,,,,,0.037772703058215285,calculated_2022_2024,D+4,Christopher R. Deluzio,Democrat,False
+RHODE ISLAND,RI,1,0.1538406963622585,2,,,,,,,,,,0.1538406963622585,calculated_2022_2024,D+15,Gabe Amo,Democrat,False
+RHODE ISLAND,RI,2,0.05289080025176862,2,,,,,,,,,,0.05289080025176862,calculated_2022_2024,D+5,Seth Magaziner,Democrat,False
+SOUTH CAROLINA,SC,1,-0.0753802093076571,2,-0.06,Nancy Mace (retiring),Solid R,Solid R,Safe R,Tilt R,Tossup,Lean R,Likely R,-0.06,cook_pvi,R+6,Nancy Mace,Republican,False
+SOUTH CAROLINA,SC,2,-0.09736441970279666,2,-0.07,Joe Wilson,Solid R,Solid R,Safe R,Safe R,Safe R,Likely R,Safe R,-0.07,cook_pvi,R+7,Joe Wilson,Republican,False
+SOUTH CAROLINA,SC,3,-0.24308062175602402,2,,,,,,,,,,-0.24308062175602402,calculated_2022_2024,R+24,Sheri Biggs,Republican,False
+SOUTH CAROLINA,SC,4,-0.18157614166737754,2,,,,,,,,,,-0.18157614166737754,calculated_2022_2024,R+18,William R. Timmons IV,Republican,False
+SOUTH CAROLINA,SC,5,-0.1416281484747923,2,,,,,,,,,,-0.1416281484747923,calculated_2022_2024,R+14,Ralph Norman,Republican,False
+SOUTH CAROLINA,SC,6,0.1211506207515407,2,,,,,,,,,,0.1211506207515407,calculated_2022_2024,D+12,James E. Clyburn,Democrat,False
+SOUTH CAROLINA,SC,7,-0.147842399251466,2,,,,,,,,,,-0.147842399251466,calculated_2022_2024,R+15,Russell Fry,Republican,False
+SOUTH DAKOTA,SD,0,-0.23378880044696904,2,,,,,,,,,,-0.23378880044696904,calculated_2022_2024,R+23,Dusty Johnson,Republican,False
+TENNESSEE,TN,1,-0.2985891611964027,2,,,,,,,,,,-0.2985891611964027,calculated_2022_2024,R+30,Diana Harshbarger,Republican,False
+TENNESSEE,TN,2,-0.1844014226502862,2,,,,,,,,,,-0.1844014226502862,calculated_2022_2024,R+18,Tim Burchett,Republican,False
+TENNESSEE,TN,3,-0.19389147149877378,2,,,,,,,,,,-0.19389147149877378,calculated_2022_2024,R+19,"Charles J. ""Chuck"" Fleischmann",Republican,False
+TENNESSEE,TN,4,-0.2265763735472276,2,,,,,,,,,,-0.2265763735472276,calculated_2022_2024,R+23,Scott DesJarlais,Republican,False
+TENNESSEE,TN,5,-0.07809648168292355,2,-0.1,Andy Ogles,Solid R,Solid R,Safe R,Likely R,Safe R,Likely R,Safe R,-0.1,cook_pvi,R+10,Andrew Ogles,Republican,False
+TENNESSEE,TN,6,-0.1702171051424576,2,,,,,,,,,,-0.1702171051424576,calculated_2022_2024,R+17,John W. Rose,Republican,False
+TENNESSEE,TN,7,-0.1091456363404095,2,-0.1,Matt Van Epps,Solid R,Solid R,Safe R,Safe R,Likely R,Solid R,Safe R,-0.1,cook_pvi,R+10,Matt Van Epps,Republican,False
+TENNESSEE,TN,8,-0.24430201051467534,2,,,,,,,,,,-0.24430201051467534,calculated_2022_2024,R+24,David Kustoff,Republican,False
+TENNESSEE,TN,9,0.23289234300760414,2,-0.09,Steve Cohen (retiring),Solid R (flip),Solid R (flip),Safe R (flip),Likely R (flip),Likely R (flip),Likely R (flip),Safe R (flip),-0.09,cook_pvi,R+9,Steve Cohen,Democrat,False
+TEXAS,TX,1,-0.2639662333453228,2,,,,,,,,,,-0.2639662333453228,calculated_2022_2024,R+26,Nathaniel Moran,Republican,False
+TEXAS,TX,2,-0.15643503612578527,2,-0.11,Dan Crenshaw (lost renomination),Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.11,cook_pvi,R+11,Dan Crenshaw,Republican,False
+TEXAS,TX,3,-0.12147523851724473,2,,,,,,,,,,-0.12147523851724473,calculated_2022_2024,R+12,Keith Self,Republican,False
+TEXAS,TX,4,-0.18210734537551426,2,,,,,,,,,,-0.18210734537551426,calculated_2022_2024,R+18,Pat Fallon,Republican,False
+TEXAS,TX,5,-0.1456803467354459,2,,,,,,,,,,-0.1456803467354459,calculated_2022_2024,R+15,Lance Gooden,Republican,False
+TEXAS,TX,6,-0.2019428966536327,2,,,,,,,,,,-0.2019428966536327,calculated_2022_2024,R+20,Jake Ellzey,Republican,False
+TEXAS,TX,7,0.1268148093554045,2,,,,,,,,,,0.1268148093554045,calculated_2022_2024,D+13,Lizzie Fletcher,Democrat,False
+TEXAS,TX,8,-0.18477785466224433,2,,,,,,,,,,-0.18477785466224433,calculated_2022_2024,R+18,Morgan Luttrell,Republican,False
+TEXAS,TX,9,0.25980959266038123,2,-0.09,New seat,Solid R (flip),Solid R (flip),Safe R (flip),Likely R (flip),Likely R (flip),Likely R (flip),Safe R (flip),-0.09,cook_pvi,R+9,Al Green,Democrat,False
+TEXAS,TX,10,-0.14866509546241677,2,-0.1,Michael McCaul (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Solid R,Safe R,-0.1,cook_pvi,R+10,Michael T. McCaul,Republican,False
+TEXAS,TX,11,-0.2485664242582103,2,,,,,,,,,,-0.2485664242582103,calculated_2022_2024,R+25,August Pfluger,Republican,False
+TEXAS,TX,12,-0.13719364034332204,2,,,,,,,,,,-0.13719364034332204,calculated_2022_2024,R+14,Craig A. Goldman,Republican,False
+TEXAS,TX,13,-0.25033477857655834,2,,,,,,,,,,-0.25033477857655834,calculated_2022_2024,R+25,Ronny Jackson,Republican,False
+TEXAS,TX,14,-0.19280220997893177,2,,,,,,,,,,-0.19280220997893177,calculated_2022_2024,R+19,"Randy K. Weber, Sr.",Republican,False
+TEXAS,TX,15,-0.05573924820368817,2,-0.07,Monica De La Cruz,Likely R,Lean R,Likely R,Likely R,Likely R,Tilt R,Lean R,-0.07,cook_pvi,R+7,Monica De La Cruz,Republican,False
+TEXAS,TX,16,0.11645753042567986,2,,,,,,,,,,0.11645753042567986,calculated_2022_2024,D+12,Veronica Escobar,Democrat,False
+TEXAS,TX,17,-0.16272436897409143,2,,,,,,,,,,-0.16272436897409143,calculated_2022_2024,R+16,Pete Sessions,Republican,False
+TEXAS,TX,18,0.21348933485818145,2,,,,,,,,,,0.21348933485818145,calculated_2022_2024,D+21,Christian D. Menefee,Democrat,False
+TEXAS,TX,19,-0.2485664242582103,2,,,,,,,,,,-0.2485664242582103,calculated_2022_2024,R+25,Jodey C. Arrington,Republican,False
+TEXAS,TX,20,0.2185660010879203,2,,,,,,,,,,0.2185660010879203,calculated_2022_2024,D+22,Joaquin Castro,Democrat,False
+TEXAS,TX,21,-0.12862538847915558,2,-0.11,Chip Roy (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Solid R,Safe R,-0.11,cook_pvi,R+11,Chip Roy,Republican,False
+TEXAS,TX,22,-0.12745596593383754,2,-0.11,Troy Nehls (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Solid R,Safe R,-0.11,cook_pvi,R+11,Troy E. Nehls,Republican,False
+TEXAS,TX,23,-0.10522318950985646,2,-0.07,Vacant,Likely R,Likely R,Likely R,Tossup,Lean R,Lean R,Lean R,-0.07,cook_pvi,R+7,,,True
+TEXAS,TX,24,-0.09881400140083899,2,-0.07,Beth Van Duyne,Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Safe R,-0.07,cook_pvi,R+7,Beth Van Duyne,Republican,False
+TEXAS,TX,25,-0.2485664242582103,2,,,,,,,,,,-0.2485664242582103,calculated_2022_2024,R+25,Roger Williams,Republican,False
+TEXAS,TX,26,-0.1910871141495324,2,,,,,,,,,,-0.1910871141495324,calculated_2022_2024,R+19,Brandon Gill,Republican,False
+TEXAS,TX,27,-0.151000359185098,2,,,,,,,,,,-0.151000359185098,calculated_2022_2024,R+15,Michael Cloud,Republican,False
+TEXAS,TX,28,0.04865957651657288,2,-0.03,Henry Cuellar,Lean D,Tilt D,Lean D,Tilt D,Lean D,Likely D,Likely D,-0.03,cook_pvi,R+3,Henry Cuellar,Democrat,False
+TEXAS,TX,29,0.18492494979267682,2,,,,,,,,,,0.18492494979267682,calculated_2022_2024,D+18,Sylvia R. Garcia,Democrat,False
+TEXAS,TX,30,0.26381904835574266,2,,,,,,,,,,0.26381904835574266,calculated_2022_2024,D+26,Jasmine Crockett,Democrat,False
+TEXAS,TX,31,-0.19571870926455245,2,,,,,,,,,,-0.19571870926455245,calculated_2022_2024,R+20,John R. Carter,Republican,False
+TEXAS,TX,32,0.1384755661975285,2,-0.08,New seat,Solid R (flip),Solid R (flip),Safe R (flip),Likely R (flip),Likely R (flip),Likely R (flip),Likely R (flip),-0.08,cook_pvi,R+8,Julie Johnson,Democrat,False
+TEXAS,TX,33,0.2141512204336246,2,,,,,,,,,,0.2141512204336246,calculated_2022_2024,D+21,Marc A. Veasey,Democrat,False
+TEXAS,TX,34,0.02981636002195215,2,-0.03,Vicente Gonzalez,Tossup,Tossup,Tossup,Tossup,Lean D,Likely D,Lean D,-0.03,cook_pvi,R+3,Vicente Gonzalez,Democrat,False
+TEXAS,TX,35,0.20113362813631241,2,-0.04,New seat,Likely R (flip),Likely R (flip),Lean R (flip),Tilt R (flip),Tossup,Tilt R (flip),Tossup,-0.04,cook_pvi,R+4,Greg Casar,Democrat,False
+TEXAS,TX,36,-0.19266290888883114,2,,,,,,,,,,-0.19266290888883114,calculated_2022_2024,R+19,Brian Babin,Republican,False
+TEXAS,TX,37,0.27360831741811875,2,,,,,,,,,,0.27360831741811875,calculated_2022_2024,D+27,Lloyd Doggett,Democrat,False
+TEXAS,TX,38,-0.13197460290902602,2,-0.1,Wesley Hunt (retiring),Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Safe R,-0.1,cook_pvi,R+10,Wesley Hunt,Republican,False
+UTAH,UT,1,-0.165020436080332,2,,,,,,,,,,-0.165020436080332,calculated_2022_2024,R+17,Blake D. Moore,Republican,False
+UTAH,UT,2,-0.13155587152381729,2,,,,,,,,,,-0.13155587152381729,calculated_2022_2024,R+13,Celeste Maloy,Republican,False
+UTAH,UT,3,-0.17330407522227673,2,,,,,,,,,,-0.17330407522227673,calculated_2022_2024,R+17,Mike Kennedy,Republican,False
+UTAH,UT,4,-0.16409554636275595,2,,,,,,,,,,-0.16409554636275595,calculated_2022_2024,R+16,Burgess Owens,Republican,False
+VERMONT,VT,0,0.18588375407214364,2,,,,,,,,,,0.18588375407214364,calculated_2022_2024,D+19,Becca Balint,Democrat,False
+VIRGINIA,VA,1,-0.06345882721728896,2,-0.03,Rob Wittman,Lean R,Lean R,Lean R,Tilt R,Lean R,Tilt R,Tossup,-0.03,cook_pvi,R+3,Robert J. Wittman,Republican,False
+VIRGINIA,VA,2,-0.01692618969359075,2,0.0,Jen Kiggans,Tossup,Tossup,Tossup,Tilt D (flip),Lean D (flip),Lean D (flip),Likely D (flip),0.0,cook_pvi,EVEN,Jennifer A. Kiggans,Republican,False
+VIRGINIA,VA,3,0.1887474713090705,2,,,,,,,,,,0.1887474713090705,calculated_2022_2024,D+19,"Robert C. ""Bobby"" Scott",Democrat,False
+VIRGINIA,VA,4,0.1640652808812202,2,,,,,,,,,,0.1640652808812202,calculated_2022_2024,D+16,Jennifer L. McClellan,Democrat,False
+VIRGINIA,VA,5,-0.07462876670187596,2,-0.06,John McGuire,Solid R,Solid R,Likely R,Tilt R,Likely R,Lean R,Likely R,-0.06,cook_pvi,R+6,John J. McGuire III,Republican,False
+VIRGINIA,VA,6,-0.1434061302824768,2,,,,,,,,,,-0.1434061302824768,calculated_2022_2024,R+14,Ben Cline,Republican,False
+VIRGINIA,VA,7,0.019707157296094402,2,0.02,Eugene Vindman,Likely D,Likely D,Likely D,Likely D,Safe D,Solid D,Safe D,0.02,cook_pvi,D+2,Eugene Simon Vindman,Democrat,False
+VIRGINIA,VA,8,0.24729073630652815,2,,,,,,,,,,0.24729073630652815,calculated_2022_2024,D+25,"Donald S. Beyer, Jr.",Democrat,False
+VIRGINIA,VA,9,-0.2286840362111822,2,,,,,,,,,,-0.2286840362111822,calculated_2022_2024,R+23,H. Morgan Griffith,Republican,False
+VIRGINIA,VA,10,0.029124077311223906,2,,,,,,,,,,0.029124077311223906,calculated_2022_2024,D+3,Suhas Subramanyam,Democrat,False
+VIRGINIA,VA,11,0.1708113876530618,2,,,,,,,,,,0.1708113876530618,calculated_2022_2024,D+17,James R. Walkinshaw,Democrat,False
+WASHINGTON,WA,1,0.13503673774591657,2,,,,,,,,,,0.13503673774591657,calculated_2022_2024,D+14,Suzan K. DelBene,Democrat,False
+WASHINGTON,WA,2,0.12245905907760779,2,,,,,,,,,,0.12245905907760779,calculated_2022_2024,D+12,Rick Larsen,Democrat,False
+WASHINGTON,WA,3,0.013231087813413867,2,-0.02,Marie Gluesenkamp Perez,Tossup,Tossup,Lean D,Tilt D,Safe D,Likely D,Likely D,-0.02,cook_pvi,R+2,Marie Gluesenkamp Perez,Democrat,False
+WASHINGTON,WA,4,-0.21382685104367447,2,-0.1,Dan Newhouse (retiring),Solid R,Solid R,Safe R,Likely R,Safe R,Solid R,Safe R,-0.1,cook_pvi,R+10,Dan Newhouse,Republican,False
+WASHINGTON,WA,5,-0.1001212921704828,2,-0.05,Michael Baumgartner,Solid R,Solid R,Safe R,Safe R,Likely R,Likely R,Likely R,-0.05,cook_pvi,R+5,Michael Baumgartner,Republican,False
+WASHINGTON,WA,6,0.0858443693729985,2,,,,,,,,,,0.0858443693729985,calculated_2022_2024,D+9,Emily Randall,Democrat,False
+WASHINGTON,WA,7,0.35104667728000927,2,,,,,,,,,,0.35104667728000927,calculated_2022_2024,D+35,Pramila Jayapal,Democrat,False
+WASHINGTON,WA,8,0.03904606467725091,2,,,,,,,,,,0.03904606467725091,calculated_2022_2024,D+4,Kim Schrier,Democrat,False
+WASHINGTON,WA,9,0.23516895967591872,2,,,,,,,,,,0.23516895967591872,calculated_2022_2024,D+24,Adam Smith,Democrat,False
+WASHINGTON,WA,10,0.0801260499786337,2,,,,,,,,,,0.0801260499786337,calculated_2022_2024,D+8,Marilyn Strickland,Democrat,False
+WEST VIRGINIA,WV,1,-0.20643420357272876,2,,,,,,,,,,-0.20643420357272876,calculated_2022_2024,R+21,Carol D. Miller,Republican,False
+WEST VIRGINIA,WV,2,-0.18025493387184888,2,,,,,,,,,,-0.18025493387184888,calculated_2022_2024,R+18,Riley M. Moore,Republican,False
+WISCONSIN,WI,1,-0.0470573277769491,2,-0.02,Bryan Steil,Likely R,Solid R,Likely R,Lean R,Tossup,Lean R,Lean R,-0.02,cook_pvi,R+2,Bryan Steil,Republican,False
+WISCONSIN,WI,2,0.2146848438115162,2,,,,,,,,,,0.2146848438115162,calculated_2022_2024,D+21,Mark Pocan,Democrat,False
+WISCONSIN,WI,3,-0.01464024777518308,2,-0.03,Derrick Van Orden,Tossup,Tossup,Tossup,Tossup,Tossup,Tilt D (flip),Tossup,-0.03,cook_pvi,R+3,Derrick Van Orden,Republican,False
+WISCONSIN,WI,4,0.2706226039568493,2,,,,,,,,,,0.2706226039568493,calculated_2022_2024,D+27,Gwen Moore,Democrat,False
+WISCONSIN,WI,5,-0.14302781470819972,2,,,,,,,,,,-0.14302781470819972,calculated_2022_2024,R+14,Scott Fitzgerald,Republican,False
+WISCONSIN,WI,6,-0.18005218464134032,2,,,,,,,,,,-0.18005218464134032,calculated_2022_2024,R+18,Glenn Grothman,Republican,False
+WISCONSIN,WI,7,-0.1260048603865408,2,-0.11,Tom Tiffany (retiring),Solid R,Solid R,Safe R,Likely R,Likely R,Solid R,Safe R,-0.11,cook_pvi,R+11,Thomas P. Tiffany,Republican,False
+WISCONSIN,WI,8,-0.2779625731365346,2,-0.08,Tony Wied,Solid R,Solid R,Safe R,Likely R,Likely R,Likely R,Safe R,-0.08,cook_pvi,R+8,Tony Wied,Republican,False
+WYOMING,WY,0,-0.2431132605505109,2,,,,,,,,,,-0.2431132605505109,calculated_2022_2024,R+24,Harriet M. Hageman,Republican,False
